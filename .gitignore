@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+# mas o .env.example deve ser versionado (serve de referência)
+!.env.example
+# configurações locais/pessoais do Claude Code (convenção: *.local.json não vai pro git)
+.claude/settings.local.json
+# diretórios de dados de runtime: real (data/), smoke tests e preview
+data/
+data-*/
+*.log
+.DS_Store
+Thumbs.db

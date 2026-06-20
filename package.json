@@ -1,0 +1,21 @@
+{
+  "name": "escaliai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Quadro branco visual local (Excalidraw) com servidor MCP interno para o Claude Code",
+  "license": "MIT",
+  "author": "EscaliAI",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @escaliai/shared && npm run build -w @escaliai/server && npm run build -w @escaliai/mcp && npm run build -w @escaliai/web",
+    "init-db": "node scripts/init-db.js",
+    "start": "node apps/server/dist/index.js",
+    "smoke": "node scripts/smoke.mjs && node scripts/smoke-mcp.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
